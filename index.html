@@ -1,0 +1,172 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETA Belmonte - Painel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="logo-ponto"></span>
+            <h1>ETA Belmonte</h1>
+        </div>
+
+        <div class="status-nodered">
+            <span class="bolinha" id="bolinhaStatus"></span>
+            <span id="textoStatus">Verificando Node-Red...</span>
+        </div>
+
+        <div class="status-nodered">
+            <span class="bolinha" id="bolinhaIot"></span>
+            <span id="textoIot">Verificando IOT2050...</span>
+
+        </div>
+    </header>
+
+    <main>
+
+
+        <!-- STATUS BOMBAS -->
+        <section>
+            <h2>Status das Bombas</h2>
+
+            <div class="grid-bombas">
+                <!-- Bomba 1-->
+                <div class="card card-bomba" id="card-bomba-1">
+                    <div class="pino-label">Bomba 1</div>
+                    <div class="led" id="led-bomba-1"></div>
+                    <p class="estado" id="estado-bomba-1">-</p>
+                    <p class="horario">Últ. sinal: <span id="horario-bomba-1">--:--:--</span></p>
+                </div>
+
+                <!-- Bomba 2-->
+                <div class="card card-bomba" id="card-bomba-2">
+                    <div class="pino-label">Bomba 2</div>
+                    <div class="led" id="led-bomba-2"></div>
+                    <p class="estado" id="estado-bomba-2">-</p>
+                    <p class="horario">Últ. sinal: <span id="horario-bomba-2">--:--:--</span></p>
+                </div>
+
+                <!-- Bomba 3-->
+                <div class="card card-bomba" id="card-bomba-3">
+                    <div class="pino-label">Bomba 3</div>
+                    <div class="led" id="led-bomba-3"></div>
+                    <p class="estado" id="estado-bomba-3">-</p>
+                    <p class="horario">Últ. sinal: <span id="horario-bomba-3">--:--:--</span></p>
+                </div>
+
+                <!-- Bomba 4-->
+                <div class="card card-bomba" id="card-bomba-4">
+                    <div class="pino-label">Bomba 4</div>
+                    <div class="led" id="led-bomba-4"></div>
+                    <p class="estado" id="estado-bomba-4">-</p>
+                    <p class="horario">Últ. sinal: <span id="horario-bomba-4">--:--:--</span></p>
+                </div>
+
+                <!-- Bomba 5-->
+                <div class="card card-bomba" id="card-bomba-5">
+                    <div class="pino-label">Bomba 5</div>
+                    <div class="led" id="led-bomba-5"></div>
+                    <p class="estado" id="estado-bomba-5">-</p>
+                    <p class="horario">Últ. sinal: <span id="horario-bomba-5">--:--:--</span></p>
+                </div>
+
+                <!-- Bomba 6-->
+                <div class="card card-bomba" id="card-bomba-6">
+                    <div class="pino-label">Bomba 6</div>
+                    <div class="led" id="led-bomba-6"></div>
+                    <p class="estado" id="estado-bomba-6">-</p>
+                    <p class="horario">Últ. sinal: <span id="horario-bomba-6">--:--:--</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRESSÃO E VAZÕES (ENTRADAS ANALÓGICAS)-->
+        <section>
+            <h2>Analógicas</h2>
+
+            <div class="card" id="card-analogicas">
+                <div class="leituras">
+
+                    <!-- PRESSAO DE SAIDA -->
+                    <div class="leituras-item">
+                        <span class="leitura-label">Pressão de Saída</span>
+                        <span class="leitura-valor" id="valor-pressao">-</span>
+                    </div>
+
+                    <!-- VAZÃO 1 -->
+                    <div class="leituras-item">
+                        <span class="leitura-label">Vazão 1</span>
+                        <span class="leitura-valor" id="valor-vazao1">-</span>
+                    </div>
+
+                    <!-- VAZÃO 2 -->
+                    <div class="leituras-item">
+                        <span class="leitura-label">Vazão 2</span>
+                        <span class="leitura-valor" id="valor-vazao2">-</span>
+                    </div>
+
+                    <!-- VAZÃO 3 -->
+                    <div class="leituras-item">
+                        <span class="leitura-label">Vazão 3</span>
+                        <span class="leitura-valor" id="valor-vazao3">-</span>
+                    </div>
+                </div>
+
+                <p class="horario">Atualizado: <span id="horario-analogicas">--:--:--</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- Volume Acumulado -->
+        <section>
+            <h2>Volume Acumulado</h2>
+
+            <div class="card" id="card-volume">
+                <div class="leituras">
+
+                    <!-- Volume 1 -->
+                    <div class="leitura-item">
+                        <span class="leitura-label">Vazão 1</span>
+                        <span class="leitura-valor" id="valor-vol1">-</span>
+                    </div>
+
+                    <!-- Volume 2 -->
+                    <div class="leitura-item">
+                        <span class="leitura-label">Vazão 2</span>
+                        <span class="leitura-valor" id="valor-vol2">-</span>
+                    </div>
+
+                    <!-- Volume 3 -->
+                    <div class="leitura-item">
+                        <span class="leitura-label">Vazão 3</span>
+                        <span class="leitura-valor" id="valor-vol3">-</span>
+                    </div>
+
+                    <!-- Volume Total -->
+                    <div class="leitura-item">
+                        <span class="leitura-label">Vazão Total</span>
+                        <span class="leitura-valor" id="valor-voltotal">-</span>
+                    </div>
+                </div>
+
+                <p class="horario">Atualizado: <span id="horario-volume">--:--:--</span></p>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- RODAPÉ -->
+     <footer>
+        <span>ETA Belmonte Dashboard</span>
+        <span>.</span>
+        <span id="contadorMsgs">0 atualizações</span>
+     </footer>
+    
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mqtt/4.3.7/mqtt.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
