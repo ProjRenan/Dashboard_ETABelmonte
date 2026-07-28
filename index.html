@@ -26,7 +26,10 @@
     </header>
 
     <main>
-
+        <div class="titulo-container">
+            <h2>DISTRIBUIÇÃO</h2>
+        </div>
+        
 
         <!-- STATUS BOMBAS -->
         <section>
@@ -83,7 +86,7 @@
             </div>
         </section>
 
-        <!-- PRESSÃO E VAZÕES (ENTRADAS ANALÓGICAS)-->
+        <!-- PRESSÃO -->
         <section>
             <h2>Analógicas</h2>
 
@@ -95,6 +98,25 @@
                         <span class="leitura-label">Pressão de Saída</span>
                         <span class="leitura-valor" id="valor-pressao">-</span>
                     </div>
+                </div>
+
+                <p class="horario">Atualizado: <span id="horario-pressao">--:--:--</span>
+                </p>
+
+            </div>
+
+        </section>
+        
+        <div class="titulo-container">
+            <h2>CAPTAÇÃO</h2>
+        </div>
+
+        <!-- PRESSÃO E VAZÕES (ENTRADAS ANALÓGICAS)-->
+        <section>
+            <h2>Analógicas</h2>
+
+            <div class="card" id="card-analogicas">
+                <div class="leituras">
 
                     <!-- VAZÃO 1 -->
                     <div class="leituras-item">
