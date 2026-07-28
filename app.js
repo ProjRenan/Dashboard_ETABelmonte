@@ -208,6 +208,7 @@ function atualizarAnalogica(chave, payload) {
 
     setText('valor-' + cfg.id, texto);
     setText('horario-analogicas', horaAtual());
+    setText('horario-pressao', horaAtual() );
 
 }
 
