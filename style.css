@@ -101,6 +101,15 @@ main {
 }
 
 .titulo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 1rem 0;
+    
+}
+
+.titulo {
     display: inline-flex;
     align-items: center;
     text-align: center;
@@ -109,10 +118,8 @@ main {
     margin-bottom: 0.75rem;
     border-left: 3px solid var(--azul);
     padding-left: 0.6rem;
-    margin: 0 auto;
-    
+    line-height: 1;
 }
-
 
 /* SECÇÕES */
 section h2 {
