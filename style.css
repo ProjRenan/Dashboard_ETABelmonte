@@ -100,6 +100,14 @@ main {
     width: 100%;
 }
 
+h1.titulo {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    margin: 0;
+}
+
 .titulo-container {
     display: flex;
     justify-content: center;
@@ -295,11 +303,16 @@ footer {
 
 @media (max-width: 480px) {
     header {
-        padding: 0 1rem;
+        padding: 0 0.5em;
     }
 
-    header h1 {
-        font-size: 0.95rem;
+    header h2 {
+        font-size: 0.80rem;
+    
+    }
+    .status-nodered {
+        font-size: 0.60rem;
+    
     }
 
     main {
