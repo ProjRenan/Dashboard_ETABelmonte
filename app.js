@@ -191,10 +191,11 @@ function atualizarBomba (numero, payload) {
     payload esperado: numero em texto (ex: "45.32") */
 
 const ANALOGICAS_CFG = {
-    pressao_saida_mca: { id: 'pressao', unidade: 'mca', casas: 2},
-    vazao1_ls: { id: 'vazao1', unidade: 'L/s', casas: 2},
-    vazao2_ls: { id: 'vazao2', unidade: 'L/s', casas: 2},
-    vazao3_ls: { id: 'vazao3', unidade: 'L/s', casas: 2}
+    pressao_saida_mca: { id: 'pressao', unidade: ' mca', casas: 2},
+    vazao1_ls: { id: 'vazao1', unidade: ' L/s', casas: 2},
+    vazao2_ls: { id: 'vazao2', unidade: ' L/s', casas: 2},
+    vazao3_ls: { id: 'vazao3', unidade: ' L/s', casas: 2},
+    vazao_total_ls: { id: 'vazaototal', unidade: ' L/s', casas: 2}
 };
 
 function atualizarAnalogica(chave, payload) {
