@@ -33,6 +33,13 @@ body {
 
 /*  HEADER  */
 header {
+    /* para deixar fixo em cima */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    /* mantém */
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -98,6 +105,13 @@ main {
     max-width: 820px;
     margin: 0 auto;
     width: 100%;
+
+    /* novidade para ajudar o header e footer ficarem fixos */
+    margin-top: 60px;      /* mesma altura do header */
+    margin-bottom: 56px;   /* altura aproximada do footer — ajuste se necessário */
+    overflow-y: auto;      /* só o main rola, não a página inteira */
+    height: calc(100vh - 60px - 56px); /* ocupa o espaço entre header e footer */
+    box-sizing: border-box;
 }
 
 h1.titulo {
@@ -282,6 +296,13 @@ section h2 {
 
 /* FOOTER */
 footer {
+    /* para deixar fixo em baixo */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    /* mantém */
     display: flex;
     align-items: center;
     justify-content: center;
